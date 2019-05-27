@@ -13,10 +13,9 @@ external documentation to the project:
 
 ## Team Members
 <!-- blank line -->
-*  XINJIE LAN - xinjiel2@student.unimelb.edu.au - 910030
+*  XINJIE LAN 
 
-*  LIUYI CHAI - liuyic@student.unimelb.edu.au - 971843
-
+*  LIUYI CHAI 
 
   
 
